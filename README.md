@@ -70,8 +70,6 @@ This Expo project uses:
 * **React Native** – build native apps with JavaScript
 * **TypeScript** – strongly-typed JavaScript
 * **expo-router** – simple navigation
-* **Supabase** – backend auth & database
-* **Tailwind CSS** – utility-first styling (via NativeWind)
 * **Expo Vector Icons** – built-in icon sets
 
 ## Publishing Your Project
