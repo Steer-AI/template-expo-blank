@@ -39,5 +39,10 @@ yarn-error.*
 # vscode
 .vscode/
 
-# steercode
+# agents
 .steercode/
+.claude/
+.codex/
+
+# cloudflare
+.wrangler/
